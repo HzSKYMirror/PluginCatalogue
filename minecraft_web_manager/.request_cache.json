@@ -1,0 +1,335 @@
+{
+  "NOTICE": "Not public API, DO NOT use this file",
+  "release_pages": {
+    "1": {
+      "etag": "\"c70eaeff4e4133a639c297f6ea91d894cfefb21cc4a22fa145406d3b80670daf\"",
+      "data": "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",
+      "empty": false
+    },
+    "2": {
+      "etag": "\"ef0b200f23451d4ed211633c01a706cfe75afc0b3512842a3194480bf1ab7599\"",
+      "data": "H4sIALSEg2oC/4uOBQApu0wNAgAAAA==",
+      "empty": true
+    }
+  },
+  "asset_data": {
+    "499716446": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "0.1.1",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "psutil>=6.0,<8.0"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server."
+        }
+      },
+      "size": 56908,
+      "hash_md5": "9e4d1b683a5dae6755b33779795e1e27",
+      "hash_sha256": "82d9a33e19c062ab909474b454e996c042487fb6bb41f5d3d30c23ffbcf7844f",
+      "ttl": 100
+    },
+    "508144530": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "1.0.0",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "psutil>=6.0,<8.0"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server."
+        }
+      },
+      "size": 64998,
+      "hash_md5": "fff84589894c3d54da9739ff39eaa718",
+      "hash_sha256": "ea74c738522a5c76650168534a872b7d0f688c98cd430d1b6d31ccb2d2beeb8e",
+      "ttl": 100
+    },
+    "508715126": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "1.0.1",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "psutil>=6.0,<8.0"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server."
+        }
+      },
+      "size": 69989,
+      "hash_md5": "f9b250dc78689281e382dc83884e324c",
+      "hash_sha256": "922fec915d550a5a19cf0b651135101addd4169d29526fa01eafeb766cd7fa9e",
+      "ttl": 100
+    },
+    "515857953": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "1.1.0",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "python-multipart>=0.0.9,<1.0",
+          "psutil>=6.0,<8.0"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server, with player, plugin, world and mod management."
+        }
+      },
+      "size": 88466,
+      "hash_md5": "0984f7e74087a1ea5bc10c75bb53b3ff",
+      "hash_sha256": "68cf5f22284f040ee281b9bc97a3c94eb96c30a0f6997a2a350dc7ca68891a66",
+      "ttl": 100
+    },
+    "519062999": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "1.2.0",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "python-multipart>=0.0.9,<1.0",
+          "psutil>=6.0,<8.0",
+          "ruamel-yaml>=0.17,<0.19"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server, with player, plugin, world and mod management."
+        }
+      },
+      "size": 95455,
+      "hash_md5": "9f2696baa3fa48efc334cc868b965fa7",
+      "hash_sha256": "bf71d767276764deb16430e658c237b66840aa4c008b8970e4c790b4a8bd5963",
+      "ttl": 100
+    },
+    "521586947": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "1.2.1",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "python-multipart>=0.0.9,<1.0",
+          "psutil>=6.0,<8.0",
+          "ruamel-yaml>=0.17,<0.19"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server, with player, plugin, world and mod management."
+        }
+      },
+      "size": 95960,
+      "hash_md5": "0ba559e2fa55cca37ad6bf863c3de160",
+      "hash_sha256": "be9b76e6645b0fde89d4b5de20bfe5d4335e095079fea9d649bfde9c8e655510",
+      "ttl": 100
+    },
+    "527410063": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "1.2.2",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "python-multipart>=0.0.9,<1.0",
+          "psutil>=6.0,<8.0",
+          "ruamel-yaml>=0.17,<0.19"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server, with player, plugin, world and mod management."
+        }
+      },
+      "size": 96928,
+      "hash_md5": "e218b6a8ff14aeba70cbf1414d679a42",
+      "hash_sha256": "735177d020da1a2bce066f234f260da02fd4b67d86e11a45c16b756dd7c830ad",
+      "ttl": 100
+    },
+    "530187994": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "1.2.3",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "python-multipart>=0.0.9,<1.0",
+          "psutil>=6.0,<8.0",
+          "ruamel-yaml>=0.17,<0.19"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server, with player, plugin, world and mod management."
+        }
+      },
+      "size": 104422,
+      "hash_md5": "43d6fb87ab4e2d010cd7f5c79b2a7f9f",
+      "hash_sha256": "f9d40c3ea2ccad7b528df3a2cd6144351f68d4600e4be5f260705e5ce9a541b4",
+      "ttl": 100
+    },
+    "539241221": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "1.2.4",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "python-multipart>=0.0.9,<1.0",
+          "psutil>=6.0,<8.0",
+          "ruamel-yaml>=0.17,<0.19"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server, with player, plugin, world and mod management."
+        }
+      },
+      "size": 106525,
+      "hash_md5": "88eb155d1d869326674a5b4a3bf7d77b",
+      "hash_sha256": "7e8c4b4673f378ad1af06e32e0523aa1d884d1ac02bcc2754c2f465877ad537b",
+      "ttl": 100
+    },
+    "542112624": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "1.2.5",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "python-multipart>=0.0.9,<1.0",
+          "psutil>=6.0,<8.0",
+          "ruamel-yaml>=0.17,<0.19"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server, with player, plugin, world and mod management.",
+          "zh_cn": "为 MCDReforged 管理的 Minecraft 服务器提供安全的网页仪表盘与实时控制台，支持玩家、插件、世界与 Mod 管理。"
+        }
+      },
+      "size": 106815,
+      "hash_md5": "672be8cd6bd6016369cd1673aed6b8ff",
+      "hash_sha256": "18a0db6e7011d33882f32e28c257e4e0397d38f09f6cad033c299704c86b703b",
+      "ttl": 100
+    },
+    "544035040": {
+      "meta": {
+        "schema_version": 4,
+        "id": "minecraft_web_manager",
+        "name": "Minecraft Web Manager",
+        "version": "1.2.6",
+        "link": null,
+        "authors": [
+          "ForestTrees"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.15.0"
+        },
+        "requirements": [
+          "fastapi>=0.115,<1.0",
+          "uvicorn[standard]>=0.30,<1.0",
+          "python-multipart>=0.0.9,<1.0",
+          "psutil>=6.0,<8.0",
+          "ruamel-yaml>=0.17,<0.19"
+        ],
+        "description": {
+          "en_us": "A secure web dashboard and live console for an MCDReforged-managed Minecraft server, with player, plugin, world and mod management.",
+          "zh_cn": "为 MCDReforged 管理的 Minecraft 服务器提供安全的网页仪表盘与实时控制台，支持玩家、插件、世界与 Mod 管理。"
+        }
+      },
+      "size": 107452,
+      "hash_md5": "4f6d415881eacf716b9caf7bbcd15f66",
+      "hash_sha256": "9bec18b3b64e7c84d16f71a3b32d4f374da32040c8fa0aae7c6a99dee791de3a",
+      "ttl": 100
+    }
+  },
+  "repos_info": {
+    "etag": "\"fca360e99804b07f39ecb61b676e0c6456c23c97246c5f2a761bd3a4a0ea32c9\"",
+    "data": "H4sIAFSvmmoC/62YbW/bNhCA/4rgr0ssx3GcxsDQFcs2FGjWl3nrkGEQKOksMaFIjaTsOYL/+46kJEvustoZvyTWkffweDweeaxHNB0tgovLi9nkanJ9Mz0LRlykEFnx6FP0mN2+X7J3v8zfjEwTKcDI7yiHRJKV/gzxHeEkA2maVxVjUdvnRyFB6aUEUOEz/UtJ10Sb3ivCFKBEbDg2LYJ6xERG+QHH6FjDZvObV1fT6fXQ2rvbj/Pffv+ZJQ8fp++X2cXdw9tLo0JwECKjSjLTK9e6VIswdFI1zqjOq7hSIBPBNXA9TkQRVmE7xuv1tzNDyWTDcYMZ0SGxpA3NIRCpwgPzc12wQ0t6Oge9V4IxsUFMdOJQYae5x1CevRCDmnUodA7oROyys+6gSp9ultWq7T/0owUp9KmE9GRUo4eGmZjZ1aGEUjhiFatE0lJTwU83caBtcEJmhNMn8jIcaluKse50batl1GGNkXm6vlOrQ7vTku3OWZIAXaPHX8g80DdIvS3tnv9VuY1tlKI1hU3UtpRVzGhiV4dqiEha2N1t9/3upH3xXDJJoVs2A3kTKEgqCcEG4iAlKo8FkWlAeBowtD7Aza4Eg2AlJAqDu+9vPwH+ziA9Lyw0DbqBECXXIMduL8nHXsL6b+fZ5TvGeEP92kocBQstySAfYeuHaEC1+dvu2ASTAomFJFpIP0MMiPXg046ogRR+RrIkm4iF8ORxS7JHk1IVHLerjiNb4H4T86qIm+zrcZD9LiZK0YxjPy/cjlaH3aERS8KT3NMALaxufrlIIZmnQCEub8dMxH6IqBBaWh2qnDSHqI68WWz4BjbES1j5wxvYHq+lr1ixpksbKy0cj3eNceOH38LCusUzwrMK2/zwO1p7ocnIE0hvtjc4l3u5ljSuPKbePbB3eYq9mb/nHd7NfPLduW8dVBRU+/KNZQ03lM8BTNx/MYgReMvuLWxweriDqmnyeVL962hNWeUvXA0srL8pic5bh5VEgi9/GVZYxwQvpuPxuM6BuGtPAdJXvnAoe+bKJMfrqBdq3cLwDlgQbUuilTU9xRqJCZL6sb6jdbHk87oziJ2yYswP3JIG7IIy1BDc15p2uMEoXGi6oslR1eNxAw2I9WtFeQJnhLEzDFxNE4r7Agv25pSLgfk64gwKp0YKaMpIBsTXAd3C6rCpMVIomdj6y4M9nk0ZEojGEpZoQ55OpvPzyfX59Hp5MV9MrxbT2b0tY8v0i14355PZcvJqcXm1mEzuXYyq/LlOs8XEoczJ0cwDf55U3JrJ2qNT5T3Ed3vA4khAwjA6X15kd3as+f+r1HNRQIkfSOC4K+2bwJP5mk8u58MLVCIqbvx6geIN0XjdPxC2Ny9jzYetzt0lICcqctkE5VpW0MhKKR4g0QfSfT7b1/VGvqGP9EBU2kveUJZSlVRY7Jjnon2Lq+j7phZUStE+QzYTbzJ22lNEHInZQCRK4M18OuLETJ4mwBXY91Ksz40PCrdG3UPt22XwrullPFumf7ePpW+XX3/CbAZQYYvtP7Ym8+VP7OH+89XT/fKHp5F5xSHmtdAcP4+YgfZOpirSUJRs+Na7gbi5TEWmUhSrFRYrf1VUDuZuvW7elU0bRlZv7friyO5oc6ksBVptfYHW2DJFlDQxan/8iV9rqmhMGdXb4bOUezdxK9Xzd+PpNvaaDimsSMV05ApP63dCbeSVIAvaBUM9Gjx0nbl+mgxEJn/0PvE27uJ5385YM+mdfQspyshtZS0egbeP0Rz0BucwCLn+Zb4LnN0/FXWBZPUXAAA="
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "NOTICE": "Not public API, DO NOT use this file",
+  "release_pages": {
+    "1": {
+      "etag": "\"81d280b8f0915f67dcbcd17eb8c80260c2929e2c81a21d7d14043545a27b026c\"",
+      "data": "H4sIAF2LpWoC/+2bb2/jNhKHv4rhfVvH/C9SwKEorl0cDl10u5cWuDYHgxJJW13ZMiQ5vt1g+9k7pCVHzjlOnFhvbgUEjEHO/IYaUSM+ofP73XhT5uN4NF7U9bqKp1O9zq7mWb3YJFdpsZyWdl1U03/Ya11MPn2e5vlyUpd6VeW6LkoYza2ubDUlCkccKSnH34zGuqpsXc0uKzzdqXr9zTovtHmov+utLhDj7tuVXtpvcp3Y/IsPuKiX+cNwnTBPBqj1fHqLr/gV8mqZAZ19TJ+vTb0oSui8G+fFPFv5MK3m3gFLJrlSQkDHqjB2FnrHv8w+zr//6e/bf6n385D7W13r8n9yH3rb3GwqW6bFqrarOsx/M92Lf3v7N+Zl5mUjtIsSsn7ydnrN+1SfkTRv6oo8L7YgMDsnyHTvdq+RreYv0QC3u2lRLyxkDsbDTZ9nVX3mhILLXfgFiQsqFSSxtOY8ncYJprRdwWzuwkLeyW2SKi2zdZ0VqzMnd+DqtYpyrlfZZ/0CLXANEuEBO881uHhfewvr70znnc/ddF1mtzr99GU3h9Rmt5Dilwg+cPZ69ae1DU8WWIZ1D79nt5ndztqR9SbJszTcjqy2M22W4Zl1Oq/sl8PH88MPs4/b73/6OaFvi4p9+Lf88C7E0POZrzHe5L4wwF2f23oG01xmdVYt/OhSg7bXbKwPS8zk3tmU2tXtLHzRWC43tU5y2+lbl7apSZ3OtLS6hgxo7z0miIgJohOEr5GIEYmZ+m1Xc83jVvCzswqZqRaP2fGYid/u3xBg8fuF3j87wSkVjCOOJNuXzX3Pg/vyXfe+/LqxTnaz/OOP72bX+zCzXZavlqkJKyK8GMBstcnz/evIDgV8KOBDAf+/KODNs7W31+s12Ic8T4u0tvWkqqFqLpv1UQejpgyYnexn34cRFB9fm7O5rUJBrBaacBFLh5BhlEjGuXKSa4KsTE2EZGIsTzG1EksVOZZSLJhFjuIoYgQb7RTTPAkFH9ZW2AenxWblxSV5qpqzmNOnqzlY8WCVlMXW524f6RVb4Faj2QdPT1TYL//ZvQsTneevgohGo7P1/pytX63aaHRUk8J88nI3GyEcg5Yn6Ka8WflPxEFLEYaWcHqz4XDnocURfFbcmptNlLoEWmuCpYHRSFF9s5FJCqMUIXKoI7GFUZ4oaJll6jkKY1jVlyI9IYWgkvCLk14r3CfpPYjRF+mxLum1MQfSGzYKw0bh6yC9n7+j2w9HSI+9hvTYpUmPTzCZIHWNUYxpTMjxvcHeisdExRQ9RnodNbBDqF/SI4JRFokO6bU9p0jv2ryfvTtNemwgvaGADwV8IL1zSE9F9CjoJcxYjAwmhEdYA9YlhhGqlJQqSZDWkRDKIOQUZTQiSiKaMu6ENpShxClyFPQUOlnMQ5km8oxi3hfosaOgx/oEPdYL6LEToAcwJ7kHsgRQzDmsPfpNRtAjlYWWaORBTQqPaN6LWw2fuULwOWJIeC+UehtkfJt6tYhI/5kmvsXel7O0tZTOwKhEzuOj8/AH6wq3XhzWIvQTh1t7EZFk3y8kCz3S23hNzmSILkQ7ypz1wIqEO7i69roiDjpCoggQFlkfkdxfBadpANbIX7WLnJ85kaM/vSP11MupdT6cpYFoo3CZQKsR1SoE8slxgZUJ8wlxLFymsBelWC4oEHl0eYpthHul2MMYfVEsvcIdim1iDhQ7bIKGTdDXQbHv8S/LxRGKbQrDyyi2cb4oxeIJia4RjamMGXp047Oz4jGj7TnkcYpt1bwd7pliMY045qRDsU3PSYr9p9xsT1MsZHmg2KGADwV8oNjnU2xEuDpGsZwhxBPpqEU8he27dARoVjuirJHIOAI6SmvgF6uUSpkwyACL0BTIRevdlwKfeVzZLdMk5uo5xRz1S7FQSqcnCmwfFNu8Iy9MsY1qS7Fv3rwZtYwplcSPUq0/ymzYrwtpEjF/EKmIarmxy6JdhuweX3IFhAz86VkX1pWn00T4SNazomDatLG6Xl1lYan0x6loT6ddmhVcRn6GPHqBDrBpS9EySYiHVRfoHek9G+84OfVQepiji+IpiyiPevg6bSvcK54exugLT9HBIWsTc8DTYXcz7G6+Ejz9L9tWR/AUveaQFfVwyAp7FXaNVMxJTOmpHQ3zf5dHYKVO4+lOTcVY9oyniERERKKDp03PSTx9e/vx45NZHvB0KOBDAR/w9Pl4yiOBj+GpS23CrE0dTQ2TBDvCODWMcqKM0dBNeCJSKizWUWQ4iSxTnGHr0ZQ5IY7jKT5VzH2ZRjGTTxdz1P4HRV94CqV0eqLA9oGnqJdDVnR4yPo2K6t69CssT1gnoy6EAlracIBqRv4SrYPHz5qrdb6Bl8XVH5U3B04jZrRDgVHDg0CaCfCawu2Bov8KLlae9ayDRP0FGA6C9A05AAA=",
+      "empty": false
+    },
+    "2": {
+      "etag": "\"ef0b200f23451d4ed211633c01a706cfe75afc0b3512842a3194480bf1ab7599\"",
+      "data": "H4sIALSEg2oC/4uOBQApu0wNAgAAAA==",
+      "empty": true
+    }
+  },
+  "asset_data": {
+    "320272676": {
+      "meta": {
+        "schema_version": 4,
+        "id": "llm_translator",
+        "name": "llm_translator",
+        "version": "1.0.0",
+        "link": "https://github.com/HeTao-yz/llm-translator",
+        "authors": [
+          "HeTao_yz"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.0.0"
+        },
+        "requirements": [
+          "mcdreforged >= 2.0.0",
+          "openai"
+        ],
+        "description": {
+          "en_us": "在游戏内使用大语言模型进行对不同语种玩家间的对话翻译"
+        }
+      },
+      "size": 5761,
+      "hash_md5": "1cb3ada28ac473ce7cebd593f9c7d1a4",
+      "hash_sha256": "fceb4eecf3cd4821f2453d43529ddacf325b6c36e1a77d527e49541eaa884f66",
+      "ttl": 100
+    },
+    "321375152": {
+      "meta": {
+        "schema_version": 4,
+        "id": "llm_translator",
+        "name": "LLM_Translator",
+        "version": "1.3.1",
+        "link": "https://github.com/HeTao-yz/llm-translator",
+        "authors": [
+          "HeTao_yz"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.0.0"
+        },
+        "requirements": [
+          "mcdreforged >= 2.0.0",
+          "openai",
+          "nbtlib"
+        ],
+        "description": {
+          "en_us": "在游戏内使用大语言模型进行翻译。支持翻译玩家对话，游戏内木牌文字，讲台上的书籍内容。"
+        }
+      },
+      "size": 7259,
+      "hash_md5": "55de02e5a2c9e038b74184865ebd365c",
+      "hash_sha256": "54005b8f3e05c3ef8f271aaf29ed80df2ade9aae0de999c46d0d5723ce16aa88",
+      "ttl": 100
+    },
+    "326434764": {
+      "meta": {
+        "schema_version": 4,
+        "id": "llm_translator",
+        "name": "LLM_Translator",
+        "version": "1.4.0",
+        "link": "https://github.com/HeTao-yz/llm-translator",
+        "authors": [
+          "HeTao_yz"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.0.0",
+          "minecraft_data_api": ">=1.4.0"
+        },
+        "requirements": [
+          "mcdreforged >= 2.0.0",
+          "openai",
+          "nbtlib"
+        ],
+        "description": {
+          "en_us": "在游戏内使用大语言模型进行翻译。支持翻译玩家对话，游戏内木牌文字，讲台上的书籍内容。"
+        }
+      },
+      "size": 9730,
+      "hash_md5": "de140c1fbeb86eb82e9122d46f862f1b",
+      "hash_sha256": "b4de10d122571a3e8bd42399889bb0aa7669d00f9343729803c45f6ad340bf92",
+      "ttl": 100
+    },
+    "364505084": {
+      "meta": {
+        "schema_version": 4,
+        "id": "llm_translator",
+        "name": "LLM_Translator",
+        "version": "1.5.0",
+        "link": "https://github.com/HeTao-yz/llm-translator",
+        "authors": [
+          "HeTao_yz"
+        ],
+        "dependencies": {
+          "mcdreforged": ">=2.0.0",
+          "minecraft_data_api": ">=1.4.0"
+        },
+        "requirements": [
+          "mcdreforged >= 2.0.0",
+          "openai",
+          "nbtlib"
+        ],
+        "description": {
+          "en_us": "在游戏内使用大语言模型进行翻译。支持翻译玩家对话，游戏内木牌文字，讲台上的书籍内容。"
+        }
+      },
+      "size": 10450,
+      "hash_md5": "944142bffad23a0cda45f1ca90aaec56",
+      "hash_sha256": "8f00d43284559f85a20e8cd708bde5c13e81897f4c3164e0f3177421daf94a5b",
+      "ttl": 100
+    }
+  },
+  "repos_info": {
+    "etag": "\"5d1c925b9611d87f3cc0c048eaafe0bf4ea1335fa47ed9af41a2688348a1249e\"",
+    "data": "H4sIAExZaGoC/62YbW/bNhCA/4rhr4sj+f0FGDps3boCLZZtLgZkGQRKoiw2lKiRlD1HyH/fHSnJklukcZgvtkTyHp6Ox+MdqyGLh5vBeOxP1vP5erq6GgxzEdPANA//CO53b3/7PZz+InZD7CIZxXbOs5GWJFecaCGxJyk5D5ruX+mWiNHxwftyXCHZnmgclRCuKLSIQ04lvFdDLnYs78qjgNVvNVvN1+vFoq/eJ6PeT4c/1zdGPQJoIoNScuxNtS7UxvNsq7reMZ2WYamojESuaa6vI5F5pdfC3+y/nyFmJ2uQnQWbzpEFq3GWAUzldbVOdcbP9egIdIcmgnNxAEBwySReK3ZisHz3EgaIVZ7QKQXLQf+jMQFT+kKFjEhl/sBwhqLAiJLGl3FqIVAJHeOx8iQthMWVoYokKzQT+YXK9USRJeSO5OyBvIAFogaBel0oakRQlu7B/y4UtjKVZ7ZQdHy0OkSU7cHELwGeCSNPHwuzgz/BSOP38B/sGT0ETU9RhpxFZjmYpgGJM7NnzW5+fL7nfyU0xLRdIhS+K2fJMrkrl/PJ6q6cryfLu3IV0hh+ie/flQsyGUP7chVCSxLj72oWQTudwvjFxAfZ+Xg1Bw71QWo+86OGsFxH+Dsla2gPwwU8L1YzfE7WOCbG3iQJzTPMMvX9iTf4pGCrDD4QuaPwm+9KAg8fIRxxNUiEHGzrz8FR7/PRO4iGg7eMQFgr6eBHqg+U5oMbTo6wCgORQF+SUAmmb2nq2u5med8JkE+vqXGpp8yKtG85xpMQzxAQdU+PbiQEVPjbRIgIIhAJhcReN3SPVPVezUyaksxtBkMwwV0IR4sagjndlCrp8zbv00QDUm2MyMssrEP5K8BP8YEoxXY5pW68llJ57YkTQneUOoIbSFU/2ZUnO8eFJzbgh1yEbiQY6BlK5amU1CetDpw1RC5C+lhJE3csQk5YLV3X3qgqzdo3UDjxNfiBG7eBeFWD5U1QdeK2lCah2ZEHKp11rTE2BuZasrB8hRB4AnXypdBZ3RPnPA17Da498Y0hsoxpVxsYRn8jvAYY/fYLODY4R9cG0ova9mCou17jZPjqLHUh5O52CPGq7wqi08YwBZHU1S7I8KqQQGp5fX1dpZTYtCGj0nVfW4Q502SUQhrsRKsaCORKGdGmakmMqjGUMVyQ2E3bltL6xmukCz1fKKCCd4MaQo+ZMU6VFrnrWrWYHj0XmiUselYN9/QEPVL1BvL8iF4Rzq/AATWLWGGS+vpUCSl3PVIQAZ8CBUJdxXFKXA/ABlJ5dW4d04KLo3t86nDM1paUaCgaiUbixJ/MR+PxaDLb+qvNfLoZj29N4VjE/VGLkb8cTVZbf7GZTjez9a31OZWeDZqO/DEO8ueb2eK2ieC1/vD4rHISP84cVSrtiP5wEtx8QzDi4G2Xl7HtvPv8ZTVwKjJaQLYBkjnsJlNlP+DbctZPPyJR5mg1vBE7EA1J71ljk7egDjdHndojNiUqsHsf2rUsad1WSPGZRvqs9RR1TtUoth/YPTuTNxlSf1TMVFRCpo83LqceW442mo5NkJBSNLd29VfX4TTuCAKOhLzXJAqa15/TEn38dhbRXFFzqQjFJpogswvT3FB+fL8dfKhHoWGL+L/6tg96vn3hV0+gvAZ7upP8+DZabN/xz7d/zR9utz8/DPFShOA9G54N9xBGTpZjKtA0K3j/QvRAwzpjCbBMEkkCmfy/JZO9bzdWx0tX7IPo2Fm6bnNgtitmaoUArY0tQBuTy4uCRSj29z/wtmeKhYwzfezf8tji365Ux961pRvXq50upgkpuQ5s9WXsTphxvILKjLXOUA1790ZXdpwmvSYMDp1XSG2tO5/6Oa8/+tEU+FkR2H2rxT3Nm6vbnOoDfEPP5bqZces4j/8DVfpi7w0XAAA="
+  }
+}

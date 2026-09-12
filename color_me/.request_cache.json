@@ -1,0 +1,67 @@
+{
+  "NOTICE": "Not public API, DO NOT use this file",
+  "release_pages": {
+    "1": {
+      "etag": "\"b714485aeb72bcfa33b18389367b4dc5cd20d6019555bcf419c4310eadca6ac1\"",
+      "data": "H4sIAFyLpWoC/+1XW2/bNhT+K4Gfa4ukqCswFGk9bAHmbmnTIVgzCJREyex0g0jZc4z895GUrLiOk9WXvGx6oa2jc75DHZLf4fdlPWrqbORfjOZCVNw3DFKxScrEvAknUZkbNa1KblxWNYuYWP1tvC+zsp5Rac8o4ZQbyHJc27Q9d/TmYkQ4p4IH54I0WjyF3FRZSeJd5NbKT0Jfvy1ITt9kJKTZg0o1F3m2m2grwQvQgqQGnIAJUjAslgB9MlWcRszLWhrXo6xMWaHwe7A+wnERRsD05HNRxjTQxtFsem3/fvshi75GePb1ejWbzixd8AURpH5ScG3dlKXhtI7KQtBC6A9ojE2Ot4sfsEJJ6w6nTabr/eISKsitIh9SNeWblFlWLiVEcFAao497BGFFehSIjFsbpZhTWTzpoBc+ZVwcOiUds9Y/snoahstK1jQ+EKiLkpNaFnI+a72RW7wm5FHNKsHK4tDpfROrwMo6JQW7J8eAyViNoY/YgbE6RgXThdyHh0a3QWtDGhYkWj20s4goW8g6H4W4E60AxaqiCuGzdNVHQP4GC0aXweZN1YQZi/SaMEEDEuf6FCck4/Th2wP78cfgr+X0119+rkvu4t9u68tPOgdJA0U3yqVnCrnyKRWBnGbOBONz9TInXLTT2Lh3bHOx6OPimiRik1/xR543goQZ3bJVNe3oacsY1ZQI+e1ERY8QQNYYgjFybyD2Afax/UdLufEzXpYvHU2gvXRN+Pxf/Toq9y++nNxyWijDBJ6DHNMye+7sLTtrcbm9Fp/i+TtrT2HHbWEneRTruuuGIN8XTZb1DYgO/D3w98Df/1H+7k5Z70+qSvrrWhtlJKgYcyGpM+92idBOHTHELey9skEXWYoAYpZSrlmRzwmybJ/ABNJQHl2MbZNYIIxDKB9ABBEkUUgpkJ8VUQ+EmCTEpHbsOsCMAHYSQGLsaNaXG0zfhaOyKRS4B1+kdE3CAHwPpQOovcK6XKra9ZmOugxvotsbsbGPZR/+bLtfSLLsSNHQRT9eu+9ZdQJcF/0IF5bxSuHcNTihVI7UtdUIgBoRuWssm8r/lgflfxtZ5j4fhzjqrWtG0jNM5OjCBEu77eJ3n3+6a0wA0EhuwZN7IzQd17U9zzufHOshX0WO7aK/ghwDfXPukw1ybGjnQzv/v8qxqw8BuN0nx8CRcgyeV47hMYBjZN1A6JvQt9zv6d3YfU6OtWhQiTt5BUH4leQYxLbrWR6wH9l2Y3lJjl0tb6/Zk8ImTRZcTdvLAhwk2cDhA4cPkuwUSeYiDzvI2hZlHYs80VOmbT9Pyi2NWr6F9pNy62XeANcHyEfuawkqYDzHk2cWVeC8ogpsi6rZ++nHuyZJgJJFGCVyRMSVX/APKrWJGZcaAAA=",
+      "empty": false
+    },
+    "2": {
+      "etag": "\"ef0b200f23451d4ed211633c01a706cfe75afc0b3512842a3194480bf1ab7599\"",
+      "data": "H4sIALOEg2oC/4uOBQApu0wNAgAAAA==",
+      "empty": true
+    }
+  },
+  "asset_data": {
+    "309727353": {
+      "meta": {
+        "schema_version": 4,
+        "id": "color_me",
+        "name": "ColorMe",
+        "version": "1.0.2",
+        "link": "https://github.com/Apricityx/ColorMe",
+        "authors": [
+          "Apricityx_"
+        ],
+        "dependencies": {},
+        "requirements": [
+          "mcdreforged~=2.14.7"
+        ],
+        "description": {
+          "en_us": "Players can change their name color by themselves!",
+          "zh_cn": "让玩家自行更改名字颜色！"
+        }
+      },
+      "size": 18259,
+      "hash_md5": "440559898522316890bbba116ef385b1",
+      "hash_sha256": "a1f1eb2034463a50bdb10340c121acbee0ecece90b4afa3e6d8703c047f0ad47",
+      "ttl": 100
+    },
+    "146895906": {
+      "meta": {
+        "schema_version": 4,
+        "id": "colorful_id",
+        "name": "Colorful ID",
+        "version": "1.0.0",
+        "link": "https://github.com/Apricityx/ColorfulID",
+        "authors": [
+          "Apricityx_"
+        ],
+        "dependencies": {},
+        "requirements": [],
+        "description": {
+          "en_us": "Colorful player names!",
+          "zh_cn": "让玩家的名字五颜六色！"
+        }
+      },
+      "size": 8294725,
+      "hash_md5": "dceb789edbef4811a472c1c8c6589d4f",
+      "hash_sha256": "78ba6df66b6aeba9a5fe84f60d5832a37821a6271a74865179f58ea93ce9c9b6",
+      "ttl": 100
+    }
+  },
+  "repos_info": {
+    "etag": "\"efab81ae6d07ac6c72b875421383d4fc5b7d9b6a19f3e8e7d2a90da7479289bf\"",
+    "data": "H4sIAJkapGoC/6VYbW/bNhD+K4a/LrEsR3YSA0U3LED2IenSIt2GLINASZTFmCI1krLrCP7vO5KSLHpNW0tfZOvE5+GR98I7VmOSjJejy2Axm8+CxeXZaMx4gkMjHX8K16ub3+9+E1xux/oTyrGW/8opF/dYi9KS0rCR/1IIEhO1++J1RoBsg5T+niIqMUj4lmEB79WY8hVhDlIjrEpXs2A2vbh2Nbq/+bj4468PNH6Jg/uXj7v7m/u5hiCYAomwFFSPypQq5NLzrFROVkRlZVRKLGLOFGZqEvPcK71mjvebd4FmWYmax06mRceMBanZLAVQSs9RPlM5Pdajg3DGppxSvgWK8KRpvBZ3ICFs1YsEcJXHVYZh82DA3mwDkepUlQymMj+we4ZGwk4KnJxIVKNAKe0l+8oTuOCWr4xkLEihCGenqudgNRkXK8TIK+pDBljDoTU7FWswGow34Ienoi2o8kxMxbu91SLGZAP73IvxCK0J1a4w0fwZhpoQgN9wQ/A2bL4UZURJbGxCFA5RkpsoNvG9PyEGumkiwa2BNOy5vIrQ9XM5D6YJPKP55XMZ4OsA/qcLkC/m1755XjyXaTr1bSSIdSfNfHsjjCG+rorm+d4+vgH3DFaTrPGuL4eGVvrZRFIMoYoiLpDioi+pw1E5r2YOhVHel9tgTfLjvPfOGaxJ/1KW+Me8+S0uQyHbcGFlHtW5bRDtIUaQlGTFMO7L1OIrr027kUAsznpTNvCq/metila9jYpslosoj/pywBDP4CtPZqg+XFQ4QCvNqOEuocDpEEINPxAq0d+uRj1h7NrQwYGmwMZ9GRu4VzWEFLFViVa9GVt8c0iv0CsWA/SrCWymYkqQqByUqA4UnWM/GqDigeG4jhjGaE8rs+w8J6r/ig3adelhlNoP/0erBQOyXwN38qlN1vWnYdn6q/x1wT7EmTTcq34qkMqabSiQwP13QaO9KkJQ7EwmkyrDyB7TORb9o9KCzdki4gxKsp48VQOHSiRHyhTQqVEvgYqacpT01bDFt3Yfdjw7di6gj+xLZ7AOW04oloqz/tZoCRxexhVJSfxDXcNb1A5H9V4SFuMzROkZuJWCseCn0JTVmT7CtH+a12BQH5rzulGgGPU/iBp45dVVaYILyndDMkqHwQSmwEhBK4KU5ppNZ8H51D+f+Y9+sJwtlv78ybQjReKOmp/70/PZ1aM/X/r+MgierD/J7K1BwfJi+tTk2Vpz+PudJkUvyBwfMuuAfj5Alm9CYgqedEpD1M61Yaf2URnPcQGnO2AYxIXp0V71m3/lHvcxL5nenRmIt0hB6XgkbOoEPfvDTmX2qMuQDG38glyJEteyQvAXHKsj6SFnHPoyLd+SNTnCm4rEHZUQGZdQKeue/fDFtmeNpr4JdyF4c/tTr7pOg0kHCHQooo6IF5jVy2kZp3rtJMZMYnNJBY2YMXZBzy8m0+492O2Hz6NbzLBAdPRgeuLRnQWONvVQWSRf6uuk24e7huDb4VJPLr3ulN07sHjxeEtfnv6cvz49rt+NdcuN9GWOzvlrSB6HnSUyVDgvqHsBt8VRXV+Eug3haQoV9L8lEc7eGKvo6z39DbJhx7RdcWjCVtdSBQfNzV6BNqaS5gWJNezvf+BtQySJCAWHde8QbMtsLdmxR22JxjVrp0xwikqqQtvjaKIcSWUvKgosctK6SzV27iW0myDCFHJEOk10XqHwtA5/+E5pvey9aZLzIrTRrPgas+aWkGG1hVU4TtmtW1v5/j9u+tBAcRUAAA=="
+  }
+}
